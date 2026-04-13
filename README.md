@@ -24,4 +24,4 @@ Standard tools like Puppeteer and Playwright are easily detected and resource-he
 The Birds Engine core is a proprietary technology. We offer custom builds, SDK access, and full source code licensing for enterprise partners and automation agencies.
 
 **Interested in a demo or full version?**
-📩 **Contact:** [Your Email or Telegram Link Here]
+📩 **Contact:** amir@tracy.co.il or via our website https://tracy.co.il/
